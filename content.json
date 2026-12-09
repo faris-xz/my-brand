@@ -1,0 +1,42 @@
+{
+  "ar": {
+    "nav": ["من أنا", "أبنيلك", "أعمالي", "تواصل"],
+    "heroTitle": ["فكرتك تستاهل تصير", "حقيقة."],
+    "heroLead": "أنا فارس، مطوّر ذكاء اصطناعي. قول لي وش في بالك، وأنا أبنيه.",
+    "heroMeta": "20 سنة · المدينة المنورة · عن بعد أو حضوري",
+    "aboutTitle": "ما جيت من طريق سهل، وهذا اللي علّمني.",
+    "aboutBody": "عمري 20 سنة، وأدرس الذكاء الاصطناعي بمنحة جزئية كسبتها بتفوقي (98.38%). تعلمت لينكس والأتمتة والبرمجة بنفسي من الصفر، لأني قررت أستغل فرصة ما كانت موجودة لأحد قبل.",
+    "aboutEnd": "أبي أبني اسم أفتخر فيه، وأسعد أهلي فيه.",
+    "servicesTitle": "قل لي وش تبغى، وأبنيه.",
+    "services": [["أتمتة", "شغلك المتكرر يشتغل لحاله"], ["أدوات ذكاء اصطناعي", "حلول مصممة لك بالضبط"], ["سكربتات وأنظمة", "سريعة، نظيفة، تنفذ المطلوب"]],
+    "manifesto": "إذا ينكتب بكود، أقدر أبنيه.",
+    "workTitle": "أدوات بنيتها لنفسي. تخيّل اللي أبنيه لك.",
+    "projects": [["play-max", "أداة تشغّل اللعبة بأعلى أداء للكرت، وترجّع النظام لوضعه الطبيعي تلقائياً لما تسكرها، حتى لو انهارت.", "Bash · Linux · NVML", "$ play-max game", "GPU mode enabled", "Game closed — settings restored"], ["get_music", "تحمّل قوائم يوتيوب ميوزك بجودة FLAC، تضبط الأغلفة، وتعطيك تقرير بكل شيء. بأمر واحد.", "Fish · yt-dlp · ImageMagick", "$ get_music <link>", "Downloading playlist…", "FLAC files ready · report saved"]],
+    "whyTitle": "لأني ما أسلّم شغل نص نص.",
+    "whyBody": "كل أداة بنيتها بدأت من مشكلة حقيقية، وما وقفت إلا لما اشتغلت.",
+    "whyEnd": "أتعلم بسرعة، أخطط قبل ما أبدأ، وأتفق معك على كل التفاصيل والمبلغ من أول يوم، عشان تكون مرتاح.",
+    "numbers": [["98.38%", "معدل الثانوية"], ["96", "قدرات وتحصيلي"], ["#1", "الأول على المدرسة"], ["2", "مراكز في بطولات كرة المناورة"]],
+    "beyond": "قيمنق، جيم، وكرة مناورة. ميداليات محلية في جدة، وتعلمت منها: أشتغل مع فريق، وما أستسلم.",
+    "contactTitle": "جاهز نبدأ؟", "contactBody": "فكرة، أداة، أو مشكلة. كلمني ونتفق.", "whatsapp": "كلمني على واتساب", "workLink": "شوف أعمالي ↓", "whatsLabel": "واتساب: +966 57 102 5860", "footer": "© 2026 فارس دويدري. صُنع بشغف وكثير من القهوة.", "skills": ["Linux", "Automation", "AI", "Bash", "Fish", "Wayland", "Premiere", "Photoshop"]
+  },
+  "en": {
+    "nav": ["About", "Services", "Work", "Contact"],
+    "heroTitle": ["Your idea deserves", "to be real."],
+    "heroLead": "I'm Fares, an AI developer. Tell me what's on your mind, and I'll build it.",
+    "heroMeta": "20 years old · Madinah · Remote or on-site",
+    "aboutTitle": "I didn't take the easy road. That's what taught me.",
+    "aboutBody": "I'm 20, studying AI on a partial scholarship I earned with a 98.38% GPA. I taught myself Linux, automation, and coding from zero, because I chose to seize an opportunity that never existed for anyone before.",
+    "aboutEnd": "I want to build a name I'm proud of, and make my family proud with it.",
+    "servicesTitle": "Tell me what you need. I'll build it.",
+    "services": [["Automation", "Your repetitive work runs on its own"], ["AI tools", "Solutions made exactly for you"], ["Scripts & systems", "Fast, clean, get it done"]],
+    "manifesto": "If it can be coded, I can build it.",
+    "workTitle": "Tools I built for myself. Imagine what I'll build for you.",
+    "projects": [["play-max", "Launches a game at peak GPU performance, then restores your system automatically when it closes, even after a crash.", "Bash · Linux · NVML", "$ play-max game", "GPU mode enabled", "Game closed — settings restored"], ["get_music", "Downloads YouTube Music playlists in FLAC, fixes the covers, and gives you a full report. One command.", "Fish · yt-dlp · ImageMagick", "$ get_music <link>", "Downloading playlist…", "FLAC files ready · report saved"]],
+    "whyTitle": "Because I don't deliver half-done work.",
+    "whyBody": "Every tool I built started from a real problem, and I didn't stop until it worked.",
+    "whyEnd": "I learn fast, plan before I start, and agree on every detail and price on day one, so you can feel at ease.",
+    "numbers": [["98.38%", "High school GPA"], ["96", "Qudurat & Tahsili"], ["#1", "1st in school"], ["2", "Dodgeball tournament medals"]],
+    "beyond": "Gaming, gym, and dodgeball. Local medals in Jeddah taught me to play as a team, and never quit.",
+    "contactTitle": "Ready to start?", "contactBody": "An idea, a tool, or a problem. Message me and we'll agree.", "whatsapp": "Message me on WhatsApp", "workLink": "See my work ↓", "whatsLabel": "WhatsApp: +966 57 102 5860", "footer": "© 2026 Fares Dweidri. Built with passion and a lot of coffee.", "skills": ["Linux", "Automation", "AI", "Bash", "Fish", "Wayland", "Premiere", "Photoshop"]
+  }
+}
