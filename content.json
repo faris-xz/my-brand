@@ -11,7 +11,7 @@
     "services": [["أتمتة", "شغلك المتكرر يشتغل لحاله"], ["أدوات ذكاء اصطناعي", "حلول مصممة لك بالضبط"], ["سكربتات وأنظمة", "سريعة، نظيفة، تنفذ المطلوب"]],
     "manifesto": "إذا ينكتب بكود، أقدر أبنيه.",
     "workTitle": "أدوات بنيتها لنفسي. تخيّل اللي أبنيه لك.",
-    "projects": [["play-max", "أداة تشغّل اللعبة بأعلى أداء للكرت، وترجّع النظام لوضعه الطبيعي تلقائياً لما تسكرها، حتى لو انهارت.", "Bash · Linux · NVML", "$ play-max game", "GPU mode enabled", "Game closed — settings restored"], ["get_music", "تحمّل قوائم يوتيوب ميوزك بجودة FLAC، تضبط الأغلفة، وتعطيك تقرير بكل شيء. بأمر واحد.", "Fish · yt-dlp · ImageMagick", "$ get_music <link>", "Downloading playlist…", "FLAC files ready · report saved"]],
+    "projects": [["play-max", "أداة تشغّل اللعبة بأعلى أداء للكرت، وترجّع النظام لوضعه الطبيعي تلقائياً لما تسكرها، حتى لو انهارت.", "Bash · Linux · NVML", "$ play-max game", "GPU mode enabled", "Game closed, settings restored"], ["get_music", "تحمّل قوائم يوتيوب ميوزك بجودة FLAC، تضبط الأغلفة، وتعطيك تقرير بكل شيء. بأمر واحد.", "Fish · yt-dlp · ImageMagick", "$ get_music <link>", "Downloading playlist…", "FLAC files ready · report saved"]],
     "whyTitle": "لأني ما أسلّم شغل نص نص.",
     "whyBody": "كل أداة بنيتها بدأت من مشكلة حقيقية، وما وقفت إلا لما اشتغلت.",
     "whyEnd": "أتعلم بسرعة، أخطط قبل ما أبدأ، وأتفق معك على كل التفاصيل والمبلغ من أول يوم، عشان تكون مرتاح.",
@@ -22,7 +22,7 @@
   "en": {
     "nav": ["About", "Services", "Work", "Contact"],
     "heroTitle": ["Your idea deserves", "to be real."],
-    "heroLead": "I'm Fares, an AI developer. Tell me what's on your mind, and I'll build it.",
+    "heroLead": "I'm Faris, an AI developer. Tell me what's on your mind, and I'll build it.",
     "heroMeta": "20 years old · Madinah · Remote or on-site",
     "aboutTitle": "I didn't take the easy road. That's what taught me.",
     "aboutBody": "I'm 20, studying AI on a partial scholarship I earned with a 98.38% GPA. I taught myself Linux, automation, and coding from zero, because I chose to seize an opportunity that never existed for anyone before.",
@@ -31,12 +31,12 @@
     "services": [["Automation", "Your repetitive work runs on its own"], ["AI tools", "Solutions made exactly for you"], ["Scripts & systems", "Fast, clean, get it done"]],
     "manifesto": "If it can be coded, I can build it.",
     "workTitle": "Tools I built for myself. Imagine what I'll build for you.",
-    "projects": [["play-max", "Launches a game at peak GPU performance, then restores your system automatically when it closes, even after a crash.", "Bash · Linux · NVML", "$ play-max game", "GPU mode enabled", "Game closed — settings restored"], ["get_music", "Downloads YouTube Music playlists in FLAC, fixes the covers, and gives you a full report. One command.", "Fish · yt-dlp · ImageMagick", "$ get_music <link>", "Downloading playlist…", "FLAC files ready · report saved"]],
+    "projects": [["play-max", "Launches a game at peak GPU performance, then restores your system automatically when it closes, even after a crash.", "Bash · Linux · NVML", "$ play-max game", "GPU mode enabled", "Game closed, settings restored"], ["get_music", "Downloads YouTube Music playlists in FLAC, fixes the covers, and gives you a full report. One command.", "Fish · yt-dlp · ImageMagick", "$ get_music <link>", "Downloading playlist…", "FLAC files ready · report saved"]],
     "whyTitle": "Because I don't deliver half-done work.",
     "whyBody": "Every tool I built started from a real problem, and I didn't stop until it worked.",
     "whyEnd": "I learn fast, plan before I start, and agree on every detail and price on day one, so you can feel at ease.",
     "numbers": [["98.38%", "High school GPA"], ["96", "Qudurat & Tahsili"], ["#1", "1st in school"], ["2", "Dodgeball tournament medals"]],
     "beyond": "Gaming, gym, and dodgeball. Local medals in Jeddah taught me to play as a team, and never quit.",
-    "contactTitle": "Ready to start?", "contactBody": "An idea, a tool, or a problem. Message me and we'll agree.", "whatsapp": "Message me on WhatsApp", "workLink": "See my work ↓", "whatsLabel": "WhatsApp: +966 57 102 5860", "footer": "© 2026 Fares Dweidri. Built with passion and a lot of coffee.", "skills": ["Linux", "Automation", "AI", "Bash", "Fish", "Wayland", "Premiere", "Photoshop"]
+    "contactTitle": "Ready to start?", "contactBody": "An idea, a tool, or a problem. Message me and we'll agree.", "whatsapp": "Message me on WhatsApp", "workLink": "See my work ↓", "whatsLabel": "WhatsApp: +966 57 102 5860", "footer": "© 2026 Faris Dweidri. Built with passion and a lot of coffee.", "skills": ["Linux", "Automation", "AI", "Bash", "Fish", "Wayland", "Premiere", "Photoshop"]
   }
 }

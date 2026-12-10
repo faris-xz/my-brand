@@ -4,7 +4,7 @@ const langButton = document.querySelector('#language');
 const menuButton = document.querySelector('#menu-toggle');
 const whatsappUrl = 'https://wa.me/966571025860?text=' + encodeURIComponent('هلا فارس، شفت موقعك وأبغى أتكلم معك');
 let content;
-let language = localStorage.getItem('fares-language') || (navigator.language.toLowerCase().startsWith('ar') ? 'ar' : 'en');
+let language = localStorage.getItem('faris-language') || (navigator.language.toLowerCase().startsWith('ar') ? 'ar' : 'en');
 
 const esc = (value) => String(value).replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char]);
 const link = (label, href, cls = '') => `<a class="${cls}" href="${href}">${label}</a>`;
@@ -14,10 +14,10 @@ function render() {
   const isArabic = language === 'ar';
   document.documentElement.lang = language;
   document.documentElement.dir = isArabic ? 'rtl' : 'ltr';
-  document.title = isArabic ? 'فارس دويدري — مطوّر ذكاء اصطناعي' : 'Fares Dweidri — AI Developer';
-  document.querySelector('meta[name="description"]').content = isArabic ? 'فارس دويدري — مطوّر ذكاء اصطناعي يبني أدوات وأتمتة مصممة لك.' : 'Fares Dweidri — AI developer building tools and automation made for you.';
+  document.title = isArabic ? 'فارس دويدري | مطوّر ذكاء اصطناعي' : 'Faris Dweidri | AI Developer';
+  document.querySelector('meta[name="description"]').content = isArabic ? 'فارس دويدري | مطوّر ذكاء اصطناعي يبني أدوات وأتمتة مصممة لك.' : 'Faris Dweidri | AI developer building tools and automation made for you.';
   langButton.textContent = isArabic ? 'EN' : 'عربي';
-  document.querySelector('.brand').setAttribute('aria-label', isArabic ? 'فارس' : 'Fares');
+  document.querySelector('.brand').setAttribute('aria-label', isArabic ? 'فارس' : 'Faris');
   document.querySelector('.top-actions [data-whatsapp]').textContent = isArabic ? 'واتساب' : 'WhatsApp';
   document.querySelector('#footer').textContent = t.footer;
   nav.innerHTML = t.nav.map((label, i) => `<li><a href="#${['about', 'services', 'work', 'contact'][i]}">${esc(label)}</a></li>`).join('');
@@ -25,7 +25,7 @@ function render() {
   main.innerHTML = `
     <section class="hero wrap" id="home">
       <div class="hero-copy reveal"><p class="availability"><i></i>${isArabic ? 'متاح لمشاريع جديدة' : 'Available for new projects'}</p><h1>${esc(first)} <span>${esc(second)}</span></h1><p class="lead">${esc(t.heroLead)}</p><div class="hero-actions">${link(`${esc(t.whatsapp)} <span aria-hidden="true">↗</span>`, whatsappUrl, 'button')} ${link(esc(t.workLink), '#work', 'text-link')}</div><p class="hero-meta">${esc(t.heroMeta)}</p></div>
-      <figure class="portrait reveal"><img src="portrait-cutout.webp" alt="${isArabic ? 'صورة فارس دويدري الشخصية' : 'Portrait of Fares Dweidri'}" width="750" height="1000" fetchpriority="high" decoding="async"><div class="portrait-grid" aria-hidden="true"></div><figcaption class="role-tag"><i></i>AI Developer</figcaption><span class="portrait-caption" aria-hidden="true">FARES DWEIDRI / 2026</span></figure>
+      <figure class="portrait reveal"><img src="portrait-cutout.webp" alt="${isArabic ? 'صورة فارس دويدري الشخصية' : 'Portrait of Faris Dweidri'}" width="750" height="1000" fetchpriority="high" decoding="async"><div class="portrait-grid" aria-hidden="true"></div><figcaption class="role-tag"><i></i>AI Developer</figcaption><span class="portrait-caption" aria-hidden="true">FARES DWEIDRI / 2026</span></figure>
     </section>
     <div class="marquee" aria-label="${esc(t.skills.join(', '))}"><div class="marquee-track">${[...t.skills, ...t.skills].map((s) => `<span>${esc(s)}<b>·</b></span>`).join('')}</div></div>
     <section class="section wrap about" id="about"><h2 class="reveal">${esc(t.aboutTitle)}</h2><div class="about-copy reveal"><p>${highlight(esc(t.aboutBody), isArabic ? ['منحة جزئية', 'من الصفر'] : ['partial scholarship', 'from zero'])}</p><p class="about-end">${esc(t.aboutEnd)}</p></div></section>
@@ -64,7 +64,7 @@ function observeReveals() {
 
 langButton.addEventListener('click', () => {
   language = language === 'ar' ? 'en' : 'ar';
-  localStorage.setItem('fares-language', language);
+  localStorage.setItem('faris-language', language);
   document.body.classList.add('is-switching');
   window.setTimeout(() => {
     render();
